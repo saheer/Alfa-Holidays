@@ -109,7 +109,7 @@ export default function Hero({
 
       {/* Text column: same width and side padding as the header, so the logo and headline line up */}
       <div className="relative z-10 mx-auto w-full max-w-[1280px] px-4 pb-44 pt-28 sm:pb-52 md:pb-20 md:pt-32 lg:px-8">
-        <div className="max-w-[620px] md:max-w-[520px] lg:max-w-[600px] xl:max-w-[660px]">
+        <div className="max-w-[680px] md:max-w-[520px] lg:max-w-[680px] xl:max-w-[740px]">
           <div className="relative">
             {/* dotted flight path + plane, above-right of the headline */}
             <svg
@@ -170,7 +170,7 @@ export default function Hero({
 
           <div
             style={{ animationDelay: "200ms" }}
-            className="mt-6 max-w-[560px] animate-fade-up space-y-4 text-[15px] leading-[1.7] text-white sm:text-base md:max-w-[480px] md:leading-[1.75] drop-shadow-[0_1px_8px_rgba(3,42,92,0.45)] motion-reduce:animate-none lg:mt-8 lg:text-[17px]"
+            className="mt-6 max-w-[620px] animate-fade-up space-y-4 text-[15px] leading-[1.7] text-white sm:text-base md:max-w-[580px] md:leading-[1.75] drop-shadow-[0_1px_8px_rgba(3,42,92,0.45)] motion-reduce:animate-none lg:mt-8 lg:text-[17px]"
           >
             {(heroDescription ?? []).map((p, i) => (
               <p key={i}>{p}</p>
